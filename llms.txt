@@ -1,0 +1,19 @@
+# Blame the Cat
+
+> A 3D puzzle game that runs in the browser, made by Deepcake. A piano is one second from hitting a wedding cake. Rewind five seconds, move exactly one thing on the street, then let time run. There are 21 endings, and each one comes with an itemised damage bill. The Chinese name is 都怪那只猫.
+
+- Play: https://cat.deepcake.ai/ (opens in English)
+- Play in Chinese: https://cat.deepcake.ai/?zh
+- How it plays, how it was made, questions and answers: https://cat.deepcake.ai/about/
+
+## Facts
+
+- Released: December 27, 2026
+- Runs on: phones and computers, in current Safari, Chrome, Edge or Firefox with WebGL 2. No sign-up, no install, no ads.
+- Languages: English (default) and Chinese
+- Things you can move: fruit crate, wedding cake, planter, balloon, piano stool, cat
+- A new daily puzzle, the same one for everyone
+- Characters, buildings and props are sculpted in code, with no stock models and no texture images. The renderer is custom WebGL 2.
+- All sound is recorded samples (CC0), with no synthesised tones.
+- Made by [Deepcake](https://deepcake.ai/), an AI research and design lab founded by [Yiqi Zhao](https://www.yiqizhao.design/), and built with Claude Opus 5.6.
+- Contact: info@deepcake.ai
