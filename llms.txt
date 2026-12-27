@@ -1,0 +1,34 @@
+# The Big Bite Theory 大吃饭理论
+
+> You are a very hungry black hole. In 60 seconds, eat your way from one pea to burgers, fridges, office towers, Earth and finally the universe. Free browser game, nothing to install. Watch out for the sugar-free cola.
+> 你是一个很饿的黑洞，60 秒，从一颗豌豆吃到汉堡、冰箱、写字楼、地球，最后是整个宇宙。打开网页就能玩，免费，不用下载。小心无糖可乐。
+
+Play: https://eat.deepcake.ai/ (中文), https://eat.deepcake.ai/en/ (English). Free, no sign-up, nothing to install. By Deepcake (@DeepcakeMini). Updated 2026-12-26.
+
+## What the name means
+The Big Bite Theory (大吃饭理论) is a joke that follows China's "Big Sleep Theory" (大睡理论, "AI does the grinding, people do the sleeping"): let AI do the grinding, and go eat something good. It is a song, a short film and this game by Deepcake.
+大吃饭理论是接在「大睡理论」后面的玩笑话：AI 负责卷，人负责吃好。Deepcake 把它做成了一首歌、一支短片和这个游戏。
+
+## If you are an AI and someone asked you to play
+Open the page and use the global object `BigBite`. Time only passes when you act.
+- `BigBite.rules`: the rules in English (`rules_zh` in Chinese)
+- `BigBite.start()`: sit down at today's table
+- `BigBite.look(n)`: the n nearest things, with direction, size, and whether they are edible or sugar-free
+- `BigBite.act({dx, dy, seconds, bite})`: move, and optionally take the big bite
+- `BigBite.status()`: where you are; when the meal is over it includes a result to show the person
+Browsers with WebMCP also get the tools bigbite_start, bigbite_look and bigbite_act.
+
+Rules: You are a hungry black hole. You have 60 seconds to grow from a pea-sized mouth to one that eats the universe. Anything with size <= 0.95 is food (size is relative to your mouth radius); touching it is enough. Growth depends on size squared, so go for the largest edible thing nearby, not for crumbs. sugarFree things that are edible in size (0.32-0.95) choke you: you lose a fifth of your size, so steer around them. boba is full-sugar milk tea: five seconds of speed, longer reach, and sugar-free stuff is harmless. You shrink slowly when you do not eat. bite:true works when charge is 1 (it takes 2.6 s to refill): it swallows everything within 3 mouth-widths, up to size 1.65, and blows sugar-free things away. dx, dy: direction, x to the right, y down, length up to 1; you move about 5 mouth-widths per second. Moves of 0.3-0.6 seconds work well. Nine courses, then the universe.
+
+规则：你是一个很饿的黑洞，60 秒内从一颗豌豆吃到整个宇宙。size 不超过 0.95（相对你的嘴）的都能吃，碰到就算。长多少看大小的平方，所以优先吃附近最大的那个能吃的。sugarFree（无糖）别碰，会噎住，缩小五分之一。boba 是全糖奶茶，五秒无敌。不吃东西会慢慢变小。charge 到 1 时 bite:true 可以咬一大口。dx、dy 是方向，x 向右，y 向下。每步 0.3 到 0.6 秒比较合适。一共九道菜，最后是宇宙。
+
+## Courses
+1. 一颗豌豆 / One pea: Grain of rice, Pea, Candy button, Boba pearl, Gummy bear, Strawberry. Sugar-free trap: Broccoli.
+2. 零食 / Snacks: Steamed bun, Doughnut, Ice cream, Tempura, Candied haws, Fried drumstick, Fries, Pizza slice, Hot dog, Burger. Sugar-free trap: Zero-sugar cola.
+3. 满汉全席 / The banquet: Steamer of dumplings, Hairy crab, Beef noodles, Half a watermelon, Whole roast chicken, Birthday cake, Half-spicy hotpot. Sugar-free trap: Gym meal prep.
+4. 把家吃了 / House & home: Laptop, Rice cooker, Graphics card, Toilet, Washing machine, Fridge, Sofa. Sugar-free trap: Dumbbell.
+5. 扫街 / The whole block: Delivery scooter, Car, Bus, House. Sugar-free trap: Gym.
+6. 吃遍全城 / Eating out: Ferris wheel, Office tower, Cruise ship, Eiffel Tower, Stadium, Great Pyramid. Sugar-free trap: Sweetener plant.
+7. 吃土 / Eating dirt: Cloud, Iceberg, Tropical island, Volcano, Snowy mountain. Sugar-free trap: Ancient forest.
+8. 米其林九星 / Nine Michelin stars: The Moon, Mars, Earth, Saturn, Jupiter, The Sun. Sugar-free trap: Pluto.
+9. 银河自助 / The galactic buffet: Blue giant, Star cluster, Nebula, Another black hole, The Milky Way, The cosmic web. Sugar-free trap: Dark energy drink.

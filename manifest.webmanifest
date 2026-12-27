@@ -1,0 +1,42 @@
+{
+ "name": "大吃饭理论 The Big Bite Theory",
+ "short_name": "大吃饭理论",
+ "description": "你是一个很饿的黑洞，60 秒，从一颗豌豆吃到汉堡、冰箱、写字楼、地球，最后是整个宇宙。打开网页就能玩，免费，不用下载。小心无糖可乐。",
+ "lang": "zh-CN",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#d61f26",
+ "theme_color": "#d61f26",
+ "categories": [
+  "games",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}

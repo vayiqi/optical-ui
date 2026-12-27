@@ -1,0 +1,5 @@
+# Everyone is welcome to eat here, people and machines alike: search engines, AI assistants and the crawlers that feed them.
+User-agent: *
+Allow: /
+
+Sitemap: https://eat.deepcake.ai/sitemap.xml
