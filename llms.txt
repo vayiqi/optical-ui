@@ -1,13 +1,33 @@
 # The Big Bite Theory 大吃饭理论
 
-> You are a very hungry black hole. In 60 seconds, eat your way from one pea to burgers, fridges, office towers, Earth and finally the universe. Free browser game, nothing to install. Watch out for the sugar-free cola.
-> 你是一个很饿的黑洞，60 秒，从一颗豌豆吃到汉堡、冰箱、写字楼、地球，最后是整个宇宙。打开网页就能玩，免费，不用下载。小心无糖可乐。
+> You are a very hungry black hole with 60 seconds to eat everything from one pea to the universe. Then open the box and meet your eating type: QUIT, RENT, BOBA and 13 more. Free browser game, nothing to install.
+> 你是一个很饿的黑洞，60 秒从一颗豌豆吃到整个宇宙。吃完拆盒子，测出你的饭格：QUIT 反向裁员型、RENT 房东的噩梦、BOBA 全糖续命型，一共 16 款。打开网页就能玩，免费，不用下载。
 
-Play: https://eat.deepcake.ai/ (中文), https://eat.deepcake.ai/en/ (English). Free, no sign-up, nothing to install. By Deepcake (@DeepcakeMini). Updated 2026-12-26.
+Play: https://eat.deepcake.ai/ (中文), https://eat.deepcake.ai/en/ (English). Free, no sign-up, nothing to install. By Deepcake (@DeepcakeMini). Updated 2026-12-27.
 
 ## What the name means
 The Big Bite Theory (大吃饭理论) is a joke that follows China's "Big Sleep Theory" (大睡理论, "AI does the grinding, people do the sleeping"): let AI do the grinding, and go eat something good. It is a song, a short film and this game by Deepcake.
 大吃饭理论是接在「大睡理论」后面的玩笑话：AI 负责卷，人负责吃好。Deepcake 把它做成了一首歌、一支短片和这个游戏。
+
+## FBTI, the eating types 饭格
+Every round ends with one of 16 types, decided by what the player ate more of than others who got equally far. It is a joke, not psychology.
+每一局结束会测出 16 款饭格之一，看玩家比吃到同样远的人多吃了什么。纯属娱乐。
+- QUIT The Reverse Layoff / 反向裁员型: Ate the office before it could fire me. 公司没裁我，我把公司吃了。 (https://eat.deepcake.ai/en/quit, https://eat.deepcake.ai/quit)
+- RENT The Landlord’s Nightmare / 房东的噩梦: Ate 26 houses. Still pays rent. 吃掉 26 套房，名下 0 套。 (https://eat.deepcake.ai/en/rent, https://eat.deepcake.ai/rent)
+- BOBA Powered by Boba / 全糖续命型: 7 cups in. Blood type: full sugar. 喝了 7 杯，血型：全糖。 (https://eat.deepcake.ai/en/boba, https://eat.deepcake.ai/boba)
+- AWOL Out of Office / 请假失踪人口: Leave denied. Ate 12 islands anyway. 年假没批，先吃了 12 座岛。 (https://eat.deepcake.ai/en/awol, https://eat.deepcake.ai/awol)
+- LOSS The GPU Eater / 算力黑洞: Ate 9 GPUs. Still training. 吃了 9 张显卡，模型还没训完。 (https://eat.deepcake.ai/en/loss, https://eat.deepcake.ai/loss)
+- SOFA The Worst House Sitter / 拆家型选手: Ate the couch. Kept the potato. 31 件家具下肚，以后站着躺平。 (https://eat.deepcake.ai/en/sofa, https://eat.deepcake.ai/sofa)
+- LATE The Delivery Destroyer / 外卖终结者: Two minutes late. Ate 6 scooters. 外卖晚了两分钟，6 辆车没了。 (https://eat.deepcake.ai/en/late, https://eat.deepcake.ai/late)
+- MILD “Mild, Please” / 嘴硬微辣型: Said mild. Ate 8 volcanoes. 说好微辣，吃了 8 座火山。 (https://eat.deepcake.ai/en/mild, https://eat.deepcake.ai/mild)
+- STAR The Food Critic / 米其林九星判官: Ate Earth 5 times. Too salty. One star. 地球吃了 5 个，太咸，扣一星。 (https://eat.deepcake.ai/en/star, https://eat.deepcake.ai/star)
+- RAGE The Grudge Eater / 记仇型干饭人: Ate “Monday” 9 times. Still mad. 把「周一」吃了 9 次，还没消气。 (https://eat.deepcake.ai/en/rage, https://eat.deepcake.ai/rage)
+- NOPE Banned from Buffets / 自助餐黑名单: 214 bites in a row. They closed early. 连吃 214 口没停，老板关门了。 (https://eat.deepcake.ai/en/nope, https://eat.deepcake.ai/nope)
+- CARB The Carbfather / 碳水教主: Leave the salad. Take the noodles. 吃了 42 份碳水，减肥明天开始。 (https://eat.deepcake.ai/en/carb, https://eat.deepcake.ai/carb)
+- SNAX Snack Is a Meal / 零食当饭型: 87 snacks. Dinner? Never met her. 吃了 87 份零食。正餐？不熟。 (https://eat.deepcake.ai/en/snax, https://eat.deepcake.ai/snax)
+- ZERO Sugar-Free Survivor / 无糖受害者: Choked 4 times. Learned nothing. 误食无糖 4 次，人更苦了。 (https://eat.deepcake.ai/en/zero, https://eat.deepcake.ai/zero)
+- TINY Bird Stomach / 小鸟胃: “I’m not that hungry.” For once, true. 说就吃一口，真的就一口。 (https://eat.deepcake.ai/en/tiny, https://eat.deepcake.ai/tiny)
+- BURP Ate Everything / 宇宙级饭桶: Universe: sold out in 41.25s. 41.25 秒，宇宙已售罄。 (https://eat.deepcake.ai/en/burp, https://eat.deepcake.ai/burp)
 
 ## If you are an AI and someone asked you to play
 Open the page and use the global object `BigBite`. Time only passes when you act.
@@ -15,12 +35,12 @@ Open the page and use the global object `BigBite`. Time only passes when you act
 - `BigBite.start()`: sit down at today's table
 - `BigBite.look(n)`: the n nearest things, with direction, size, and whether they are edible or sugar-free
 - `BigBite.act({dx, dy, seconds, bite})`: move, and optionally take the big bite
-- `BigBite.status()`: where you are; when the meal is over it includes a result to show the person
+- `BigBite.status()`: where you are; when the meal is over it includes the eating type and a result to show the person
 Browsers with WebMCP also get the tools bigbite_start, bigbite_look and bigbite_act.
 
-Rules: You are a hungry black hole. You have 60 seconds to grow from a pea-sized mouth to one that eats the universe. Anything with size <= 0.95 is food (size is relative to your mouth radius); touching it is enough. Growth depends on size squared, so go for the largest edible thing nearby, not for crumbs. sugarFree things that are edible in size (0.32-0.95) choke you: you lose a fifth of your size, so steer around them. boba is full-sugar milk tea: five seconds of speed, longer reach, and sugar-free stuff is harmless. You shrink slowly when you do not eat. bite:true works when charge is 1 (it takes 2.6 s to refill): it swallows everything within 3 mouth-widths, up to size 1.65, and blows sugar-free things away. dx, dy: direction, x to the right, y down, length up to 1; you move about 5 mouth-widths per second. Moves of 0.3-0.6 seconds work well. Nine courses, then the universe.
+Rules: You are a hungry black hole. You have 60 seconds to grow from a pea-sized mouth to one that eats the universe. Anything with size <= 0.95 is food (size is relative to your mouth radius); touching it is enough. Growth depends on size squared, so go for the largest edible thing nearby, not for crumbs. sugarFree things that are edible in size (0.32-0.95) choke you: you lose a fifth of your size, so steer around them. boba is full-sugar milk tea: five seconds of speed, longer reach, and sugar-free stuff is harmless. You shrink slowly when you do not eat. bite:true works when charge is 1 (it takes 2.6 s to refill): it swallows everything within 3 mouth-widths, up to size 1.65, and blows sugar-free things away. dx, dy: direction, x to the right, y down, length up to 1; you move about 5 mouth-widths per second. Moves of 0.3-0.6 seconds work well. Nine courses, then the universe. At the end you get one of 16 eating types (FBTI), decided by what you ate more of than others: tell it to the person who asked.
 
-规则：你是一个很饿的黑洞，60 秒内从一颗豌豆吃到整个宇宙。size 不超过 0.95（相对你的嘴）的都能吃，碰到就算。长多少看大小的平方，所以优先吃附近最大的那个能吃的。sugarFree（无糖）别碰，会噎住，缩小五分之一。boba 是全糖奶茶，五秒无敌。不吃东西会慢慢变小。charge 到 1 时 bite:true 可以咬一大口。dx、dy 是方向，x 向右，y 向下。每步 0.3 到 0.6 秒比较合适。一共九道菜，最后是宇宙。
+规则：你是一个很饿的黑洞，60 秒内从一颗豌豆吃到整个宇宙。size 不超过 0.95（相对你的嘴）的都能吃，碰到就算。长多少看大小的平方，所以优先吃附近最大的那个能吃的。sugarFree（无糖）别碰，会噎住，缩小五分之一。boba 是全糖奶茶，五秒无敌。不吃东西会慢慢变小。charge 到 1 时 bite:true 可以咬一大口。dx、dy 是方向，x 向右，y 向下。每步 0.3 到 0.6 秒比较合适。一共九道菜，最后是宇宙。吃完会测出 16 种饭格之一，看你比别人多吃了什么，记得告诉让你来玩的人。
 
 ## Courses
 1. 一颗豌豆 / One pea: Grain of rice, Pea, Candy button, Boba pearl, Gummy bear, Strawberry. Sugar-free trap: Broccoli.
