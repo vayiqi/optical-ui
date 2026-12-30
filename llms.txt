@@ -3,7 +3,7 @@
 > You are a very hungry black hole with 60 seconds to eat everything from one pea to the universe. Then open the box and meet your eating type: QUIT, RENT, BOBA and 13 more. Free browser game, nothing to install.
 > 你是一个很饿的黑洞，60 秒从一颗豌豆吃到整个宇宙。吃完拆盒子，测出你的饭格：QUIT 反向裁员型、RENT 房东的噩梦、BOBA 全糖续命型，一共 16 款。打开网页就能玩，免费，不用下载。
 
-Play: https://eat.deepcake.ai/ (中文), https://eat.deepcake.ai/en/ (English). Free, no sign-up, nothing to install. By Deepcake (@DeepcakeMini). Updated 2026-12-27.
+Play: https://eat.deepcake.ai/ (中文), https://eat.deepcake.ai/en/ (English). Free, no sign-up, nothing to install. By Deepcake (@DeepcakeMini). Updated 2026-12-30.
 
 ## What the name means
 The Big Bite Theory (大吃饭理论) is a joke that follows China's "Big Sleep Theory" (大睡理论, "AI does the grinding, people do the sleeping"): let AI do the grinding, and go eat something good. It is a song, a short film and this game by Deepcake.
@@ -38,9 +38,13 @@ Open the page and use the global object `BigBite`. Time only passes when you act
 - `BigBite.status()`: where you are; when the meal is over it includes the eating type and a result to show the person
 Browsers with WebMCP also get the tools bigbite_start, bigbite_look and bigbite_act.
 
-Rules: You are a hungry black hole. You have 60 seconds to grow from a pea-sized mouth to one that eats the universe. Anything with size <= 0.95 is food (size is relative to your mouth radius); touching it is enough. Growth depends on size squared, so go for the largest edible thing nearby, not for crumbs. sugarFree things that are edible in size (0.32-0.95) choke you: you lose a fifth of your size, so steer around them. boba is full-sugar milk tea: five seconds of speed, longer reach, and sugar-free stuff is harmless. You shrink slowly when you do not eat. bite:true works when charge is 1 (it takes 2.6 s to refill): it swallows everything within 3 mouth-widths, up to size 1.65, and blows sugar-free things away. dx, dy: direction, x to the right, y down, length up to 1; you move about 5 mouth-widths per second. Moves of 0.3-0.6 seconds work well. Nine courses, then the universe. At the end you get one of 16 eating types (FBTI), decided by what you ate more of than others: tell it to the person who asked. Nice touch: before you sit down, ask them what they would most like to see eaten today, and pass it on with start({wish: "my performance review"}); it gets piped onto cookies on the table.
+Rules: You are a hungry black hole. You have 60 seconds to grow from a pea-sized mouth to one that eats the universe. Anything with size <= 0.95 is food (size is relative to your mouth radius); touching it is enough. Growth depends on size squared, so go for the largest edible thing nearby, not for crumbs. sugarFree things that are edible in size (0.32-0.95) choke you: you lose a fifth of your size, so steer around them. Three things glow and are worth a detour. boba is full-sugar milk tea: five seconds of speed, longer reach, and sugar-free stuff is harmless. chili makes you run for three seconds. icePop stops the clock for two. In the last ten seconds you move a little faster. You shrink slowly when you do not eat. bite:true works when charge is 1 (it takes 2.6 s to refill): it swallows everything within 3 mouth-widths, up to size 1.65, and blows sugar-free things away. dx, dy: direction, x to the right, y down, length up to 1; you move about 5 mouth-widths per second. Moves of 0.3-0.6 seconds work well. Nine courses, then the universe. At the end you get one of 16 eating types (FBTI), decided by what you ate more of than others: tell it to the person who asked. Nice touch: before you sit down, ask them what they would most like to see eaten today, and pass it on with start({wish: "my performance review"}); it gets piped onto cookies on the table.
 
-规则：你是一个很饿的黑洞，60 秒内从一颗豌豆吃到整个宇宙。size 不超过 0.95（相对你的嘴）的都能吃，碰到就算。长多少看大小的平方，所以优先吃附近最大的那个能吃的。sugarFree（无糖）别碰，会噎住，缩小五分之一。boba 是全糖奶茶，五秒无敌。不吃东西会慢慢变小。charge 到 1 时 bite:true 可以咬一大口。dx、dy 是方向，x 向右，y 向下。每步 0.3 到 0.6 秒比较合适。一共九道菜，最后是宇宙。吃完会测出 16 种饭格之一，看你比别人多吃了什么，记得告诉让你来玩的人。开吃前可以先问 TA 今天最想吃掉什么，用 start({wish: "年终总结"}) 传进来，会印在桌上的饼干上。
+规则：你是一个很饿的黑洞，60 秒内从一颗豌豆吃到整个宇宙。size 不超过 0.95（相对你的嘴）的都能吃，碰到就算。长多少看大小的平方，所以优先吃附近最大的那个能吃的。sugarFree（无糖）别碰，会噎住，缩小五分之一。有三样东西会发光，值得绕路：boba 是全糖奶茶，五秒无敌；chili 是小米辣，狂奔三秒；icePop 是老冰棍，倒计时停两秒。最后十秒跑得快一点。不吃东西会慢慢变小。charge 到 1 时 bite:true 可以咬一大口。dx、dy 是方向，x 向右，y 向下。每步 0.3 到 0.6 秒比较合适。一共九道菜，最后是宇宙。吃完会测出 16 种饭格之一，看你比别人多吃了什么，记得告诉让你来玩的人。开吃前可以先问 TA 今天最想吃掉什么，用 start({wish: "年终总结"}) 传进来，会印在桌上的饼干上。
+
+## Things that glow
+Full-sugar boba: five seconds of eating everything, sugar-free included. Hot chili: three seconds of running. Ice pop: the clock freezes for two seconds.
+会发光的三样：全糖奶茶，五秒什么都能吃；小米辣，狂奔三秒；老冰棍，倒计时冻住两秒。
 
 ## Courses
 1. 一颗豌豆 / One pea: Grain of rice, Pea, Candy button, Boba pearl, Gummy bear, Strawberry. Sugar-free trap: Broccoli.
