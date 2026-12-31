@@ -1,6 +1,6 @@
 # Blame the Cat
 
-> A 3D puzzle game that runs in the browser, made by Deepcake. A piano is one second from hitting a wedding cake. Rewind five seconds, move exactly one thing on the street, then let time run. There are 21 endings, and each one comes with an itemised damage bill. The Chinese name is 都怪那只猫.
+> A 3D puzzle game that runs in the browser, made by Deepcake. A piano is one second from hitting a wedding cake. Rewind five seconds, move exactly one thing on the street, then let time run. There are 25 endings, and each one comes with an itemised damage bill. The Chinese name is 都怪那只猫.
 
 - Play: https://cat.deepcake.ai/ (opens in English)
 - Play in Chinese: https://cat.deepcake.ai/?zh
